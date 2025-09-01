@@ -1,0 +1,55 @@
+{
+  "kind": "singleType",
+  "collectionName": "company_infos",
+  "info": {
+    "singularName": "company-info",
+    "pluralName": "company-infos",
+    "displayName": "Company Info"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "mission": {
+      "type": "text",
+      "required": true
+    },
+    "vision": {
+      "type": "text",
+      "required": true
+    },
+    "founded": {
+      "type": "integer",
+      "required": true
+    },
+    "employees": {
+      "type": "string",
+      "required": true
+    },
+    "offices": {
+      "type": "json"
+    },
+    "socialMedia": {
+      "type": "json"
+    },
+    "awards": {
+      "type": "json"
+    },
+    "certifications": {
+      "type": "json"
+    }
+  }
+}

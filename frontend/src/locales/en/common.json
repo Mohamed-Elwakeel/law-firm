@@ -1,0 +1,184 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "services": "Services"
+  },
+  "header": {
+    "logo": "Firm Law",
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "about": "About",
+      "team": "Team",
+      "blog": "Blog",
+      "contact": "Contact"
+    },
+    "services": {
+      "corporate": "Corporate Law",
+      "litigation": "Litigation",
+      "personal": "Personal Law",
+      "international": "International Law",
+      "readMore": "Read more"
+    },
+    "search": {
+      "trigger": "Search",
+      "button": "Search",
+      "placeholder": "Search services, team, articles..."
+    },
+    "language": {
+      "toggle": "Switch Language"
+    },
+    "menu": {
+      "toggle": "Toggle Menu"
+    },
+    "cta": {
+      "bookAppointment": "Book Appointment"
+    },
+    "services": {
+      "readMore": "Read more"
+    }
+  },
+  "common": {
+    "welcome": "Welcome",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "next": "Next",
+    "previous": "Previous"
+  },
+  "forms": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email address",
+    "minLength": "Minimum {count} characters required"
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "serverError": "Server error occurred",
+    "networkError": "Network connection error",
+    "unauthorized": "Access denied"
+  },
+  "footer": {
+    "newsletter": {
+      "title": "Stay Updated",
+      "description": "Subscribe to our newsletter for the latest legal insights and news.",
+      "emailPlaceholder": "Enter your email",
+      "subscribe": "Subscribe",
+      "submitting": "Subscribing...",
+      "success": "Subscribed!",
+      "successMessage": "Thank you for subscribing to our newsletter!",
+      "errorMessage": "Failed to subscribe. Please try again."
+    },
+    "company": {
+      "name": "Firm Law",
+      "description": "Leading legal experts providing comprehensive advisory services for individuals and businesses with exceptional expertise and dedication."
+    },
+    "sections": {
+      "company": "Company",
+      "services": "Services",
+      "contact": "Contact"
+    },
+    "links": {
+      "about": "About",
+      "strategy": "Our Strategy",
+      "advantages": "Our Advantages",
+      "responsibility": "Social Responsibility",
+      "services": "All Services",
+      "corporate": "Corporate Law",
+      "litigation": "Litigation",
+      "personal": "Personal Law",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    },
+    "contact": {
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address",
+      "addressValue": "Riyadh, Saudi Arabia"
+    },
+    "copyright": "© 2024. All rights reserved."
+  },
+  "hero": {
+    "navigation": {
+      "previous": "Previous slide",
+      "next": "Next slide"
+    },
+    "controls": {
+      "play": "Play slideshow",
+      "pause": "Pause slideshow"
+    }
+  },
+  "services": {
+    "readMore": "Read more",
+    "overview": "Service Overview",
+    "process": "Our Process",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "getConsultation": "Get Consultation",
+    "viewPricing": "View Pricing",
+    "keyFeatures": "Key Features",
+    "ourProcess": "Our Process",
+    "quickContact": "Quick Contact",
+    "directCall": "Direct Call",
+    "emailUs": "Email Us",
+    "getAConsultation": "Get a Consultation",
+    "chooseThisPlan": "Choose This Plan",
+    "perService": "per service",
+    "mostPopular": "Most Popular",
+    "initialConsultation": "Initial Consultation",
+    "analysisResearch": "Analysis & Research",
+    "strategyDevelopment": "Strategy Development",
+    "implementationFollowUp": "Implementation & Follow-up",
+    "backToServices": "Back to Services",
+    "serviceError": "Service Unavailable",
+    "serviceErrorMessage": "We encountered an error while loading this service. Please try again or return to our services page.",
+    "tryAgain": "Try Again"
+  },
+  "team": {
+    "title": "Our Team",
+    "subtitle": "Meet our experienced legal professionals dedicated to providing exceptional service and expertise.",
+    "viewAll": "View All Team Members",
+    "viewProfile": "View Profile",
+    "specialization": "Specialization",
+    "about": "About",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "linkedin": "LinkedIn Profile",
+    "tryAgain": "Try Again",
+    "noTeamMembers": "No team members found."
+  },
+  "clients": {
+    "title": "What Our Clients Say",
+    "subtitle": "Discover why clients trust us with their most important legal matters. Read their experiences and success stories.",
+    "navigation": {
+      "previous": "Previous testimonial",
+      "next": "Next testimonial"
+    },
+    "cta": {
+      "title": "Ready to Join Our Satisfied Clients?",
+      "subtitle": "Get expert legal advice tailored to your needs.",
+      "button": "Get Started Today"
+    },
+    "error": {
+      "title": "Unable to Load Testimonials",
+      "message": "We're having trouble loading client testimonials right now. Please try again later.",
+      "retry": "Try Again"
+    },
+    "empty": {
+      "title": "No Testimonials Yet",
+      "message": "Client testimonials will appear here once they're available."
+    }
+  }
+}
